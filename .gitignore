@@ -1,0 +1,38 @@
+# Build outputs & debug symbols
+bin/
+obj/
+dist/
+wwwroot/
+out/
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Vault data, local state, secrets & signing material
+*.db
+*.db-wal
+*.db-shm
+*.hblob
+*.harbor
+*.tmp
+*.env
+*.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.snk
+webview2/
+
+# Verification & scratch artifacts
+_verify/
+*.png
+!docs/**/*.png
